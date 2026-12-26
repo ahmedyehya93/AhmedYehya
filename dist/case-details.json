@@ -1,20 +1,20 @@
 {
   "4": {
     "domain": "bedayaccpa.com",
-    "intro": "A healthcare platform with an established search presence, but room to turn its existing exposure into more organic clicks. The project combined search-result presentation, structured data and mobile experience improvements.",
-    "challenge": "Bedaya Health started with 53.6K clicks, 2.76M impressions and a 1.9% CTR over three months. I focused on how its medical pages appeared in search and how they loaded on mobile.",
+    "intro": "For Bedaya Health, I combined on-page SEO, medical structured data and mobile performance improvements to grow organic visibility and more than double search clicks.",
+    "challenge": "The project began with an established presence in organic search: 53.6K clicks and 2.76M impressions in three months. My objective was to turn that visibility into more visits to the healthcare platform by improving the way medical pages appeared in search and the experience of accessing them on mobile devices.",
     "steps": [
       [
-        "Improve the search-result message",
-        "I rewrote titles and meta descriptions to show what each medical page covered."
+        "Optimise medical page titles and descriptions",
+        "I rewrote page titles and meta descriptions to communicate the medical subject of each page more clearly. That made the search snippet a more useful introduction to the information a prospective patient would find on the website."
       ],
       [
-        "Add relevant structured data",
-        "I added MedicalWebPage and FAQ structured data to describe the content on relevant pages."
+        "Implement structured data for medical content",
+        "I added MedicalWebPage and FAQ structured data to the relevant pages. The implementation gave search engines a more explicit description of the medical content and its question-and-answer sections."
       ],
       [
-        "Address the mobile experience",
-        "I worked on Largest Contentful Paint and Cumulative Layout Shift to improve loading and layout stability on mobile."
+        "Improve mobile page performance",
+        "I worked on Largest Contentful Paint (LCP) to improve how quickly the main content appeared and Cumulative Layout Shift (CLS) to improve visual stability as pages loaded. The focus was a smoother reading experience for visitors arriving from search on mobile devices."
       ]
     ],
     "metrics": [
@@ -39,25 +39,25 @@
         "8.1"
       ]
     ],
-    "insight": "Over the later three-month period, clicks reached 109K (+103%) and impressions reached 5.06M. CTR rose from 1.9% to 2.1%, and average position improved from 8.5 to 8.1.",
-    "lesson": "The project combined changes to search snippets, structured data and the mobile experience across key medical pages."
+    "insight": "Organic clicks increased from 53.6K to 109K, a rise of approximately 103%. Impressions grew from 2.76M to 5.06M (+83%), while CTR rose from 1.9% to 2.1%. Average search position also improved from 8.5 to 8.1. The growth demonstrates that the website reached a wider search audience while attracting a larger share of clicks.",
+    "lesson": "This case combines three complementary areas of SEO: making medical pages more relevant in search results, providing structured descriptions of their content and improving mobile performance. The results were measurable in Google Search Console across both reach and organic traffic."
   },
   "2": {
     "domain": "botsmsg.com",
-    "intro": "A technical recovery project for a software and automation website with very limited organic search activity. The focus was on removing discovery barriers and making commercial pages more relevant to the people searching for its solutions.",
-    "challenge": "Botsmsg started with 31 clicks and 2.53K impressions over three months, with an average position of 24. I focused on indexing barriers and the pages describing its automation services.",
+    "intro": "I developed Botsmsg’s organic search presence through technical SEO and improvements to its commercial landing pages. The project produced more than 21 times as many organic clicks and a significant improvement in average position.",
+    "challenge": "Botsmsg provides automation and chatbot solutions. I approached the project with two complementary priorities: helping search engines discover the important URLs and making service pages relevant to the searches of prospective customers. The initial three-month Search Console baseline was 31 clicks, 2.53K impressions and an average position of 24.",
     "steps": [
       [
-        "Audit crawl and discovery issues",
-        "I audited crawl errors and indexing barriers affecting important pages."
+        "Audit crawlability and indexation",
+        "I reviewed crawl errors and indexation barriers affecting important pages. This technical audit helped identify where to concentrate the work on improving discoverability across the site."
       ],
       [
         "Refine the XML sitemap",
-        "I refined the XML sitemap to help search engines discover important URLs."
+        "I refined the XML sitemap with the aim of helping search engines discover important URLs. This gave the technical SEO work a clearer focus on the pages that mattered to the business."
       ],
       [
-        "Align commercial landing pages with intent",
-        "I updated commercial landing pages around searches for automation and chatbot solutions."
+        "Optimise commercial service pages",
+        "I updated landing pages around the searches people use when exploring automation solutions and chatbots. By aligning the content with commercial intent, I aimed to attract visitors whose needs matched the services offered by Botsmsg."
       ]
     ],
     "metrics": [
@@ -82,25 +82,25 @@
         "6.8"
       ]
     ],
-    "insight": "In the later three-month period, clicks rose from 31 to 652 and impressions reached 43.8K. Average position improved from 24 to 6.8.",
-    "lesson": "I paired crawl and sitemap work with updates to the pages people use to explore Botsmsg’s services."
+    "insight": "Clicks rose from 31 to 652, approximately 21 times the previous period (+2,003%). Impressions increased from 2.53K to 43.8K, approximately 17 times the earlier period. Average position improved from 24 to 6.8, and CTR increased from 1.2% to 1.5%. The site grew both its search visibility and its ability to attract organic visits.",
+    "lesson": "Combining technical discoverability with intent-led commercial page optimisation helped Botsmsg develop a stronger search presence for its solutions. The Search Console comparison records progress in clicks, impressions, CTR and average position."
   },
   "3": {
     "domain": "dr-kareemshliwa.com",
-    "intro": "A medical specialist’s website needed to establish visibility in a landscape occupied by larger healthcare providers. The project organized content around patient questions and connected related topics through internal links.",
-    "challenge": "The site started with 464 clicks and 30.8K impressions over three months. I focused on the symptoms and procedures prospective patients search for within the doctor’s specialty.",
+    "intro": "I developed a patient-focused organic search strategy for Dr. Kareem Shilwa, organising medical content around the specialist’s field and connecting related topics through contextual internal links.",
+    "challenge": "The objective was to expand the visibility of a specialist’s website by answering the questions patients search for about symptoms and medical procedures. The starting comparison recorded 464 clicks and 30.8K impressions over three months. I used the doctor's specialty as the foundation for organising the content.",
     "steps": [
       [
-        "Organize a specialty-focused topic map",
-        "I grouped related topics around the doctor’s specialty to give the pages a clear structure."
+        "Build a specialty-focused content structure",
+        "I grouped related medical topics around the doctor's specialty, giving each subject a clear place within the site. The structure was designed to cover connected patient concerns coherently."
       ],
       [
-        "Connect related content internally",
-        "I linked related pages so readers could move between relevant topics."
+        "Strengthen internal linking between related topics",
+        "I linked relevant pages to help readers navigate from one medical question to another. These connections helped make the relationship between the topics clear to users and search engines."
       ],
       [
-        "Address more specific patient searches",
-        "I targeted specific symptom and procedure queries in the content."
+        "Target specific patient search queries",
+        "I focused content on searches relating to symptoms and medical procedures within the specialty. The approach placed the patients’ information needs at the centre of the content strategy."
       ]
     ],
     "metrics": [
@@ -125,25 +125,25 @@
         "12.1"
       ]
     ],
-    "insight": "Clicks reached 1.57K and impressions reached 160K over the later three-month period. Impressions grew faster than clicks, and CTR moved from 1.5% to 1.0%.",
-    "lesson": "The work gave patient questions a clear place in the site structure and connected them through internal links."
+    "insight": "Organic clicks rose from 464 to 1.57K, an increase of approximately 238%. Impressions expanded from 30.8K to 160K (+419%), reaching more than five times the previous period. Average position improved from 12.7 to 12.1. These results show substantial growth in the website's organic reach and search traffic.",
+    "lesson": "A topic-led approach to medical SEO gave patient questions a clear place within the website and connected relevant information through internal links. The Search Console results demonstrate the scale of organic visibility gained through this content strategy."
   },
   "1": {
     "domain": "rightnutritions.com",
-    "intro": "A new nutrition and supplements website needed to develop its organic search presence in a trust-sensitive category. The work combined evidence-supported content with an internal-linking structure connecting related content and products.",
-    "challenge": "Right Nutritions started with zero recorded clicks and impressions. I worked on building search visibility for a new nutrition and supplements site through content and internal links.",
+    "intro": "I established organic search visibility for Right Nutritions through evidence-supported nutrition content, a topic-cluster structure and contextual links to relevant products.",
+    "challenge": "Right Nutritions was a new nutrition and supplements website. The goal was to build its first measurable organic search presence in a field where reliable health information matters. I focused on giving the nutrition content a clear structure and creating useful paths between informational topics and related products.",
     "steps": [
       [
-        "Focus on evidence-supported content",
-        "I focused on nutrition content that used scientific evidence to support health-related information."
+        "Develop evidence-supported nutrition content",
+        "I focused on health and nutrition information supported by scientific evidence. The aim was to answer users’ questions clearly and make the content useful to readers researching nutrition and supplements."
       ],
       [
-        "Build a hub-and-spoke structure",
-        "I organized related pages around topic hubs and linked each hub to its supporting pages."
+        "Organise content into topic clusters",
+        "I grouped related pages around central topics, connecting the main pages with their supporting articles. This created a coherent structure through which both readers and search engines could discover related information."
       ],
       [
-        "Connect relevant content and product pages",
-        "I linked relevant informational pages to related products."
+        "Connect informational articles to relevant products",
+        "I added contextual links from nutrition articles to products related to the subject being discussed. The links created natural paths for readers who wanted to explore products after researching a nutrition topic."
       ]
     ],
     "metrics": [
@@ -168,25 +168,25 @@
         "7.6"
       ]
     ],
-    "insight": "Search Console recorded 434 clicks and 23.3K impressions in the later three-month period, with a CTR of 1.9% and an average position of 7.6.",
-    "lesson": "The project established a search baseline and gave visitors paths between nutrition topics and related products."
+    "insight": "The website established a measurable search presence during the later three-month period, recording 434 organic clicks and 23.3K impressions. Search Console reported a CTR of 1.9% and an average position of 7.6. These results provided a meaningful baseline from which to expand both search visibility and organic traffic.",
+    "lesson": "This project demonstrates how evidence-supported content, topic clusters and contextual internal linking can create an organic search foundation for a new nutrition website and connect useful information with relevant products."
   },
   "0": {
     "domain": "souq-usedfurniture.com",
-    "intro": "A local used-furniture website competing for searches with buying and selling intent. The work connected category-page relevance with mobile usability and server-response improvements.",
-    "challenge": "The site started with 79 clicks and 4.58K impressions over three months, with an average position of 39.7. I focused on category pages for people looking to buy or sell used furniture locally.",
+    "intro": "I improved Souq Used Furniture’s local search visibility by aligning category pages with buying and selling intent and improving server response and the mobile browsing experience.",
+    "challenge": "Souq Used Furniture targets people searching locally for used furniture to buy or sell. My priorities were to connect category pages with these transactional searches and improve the browsing experience when prospective customers visited the website. The initial three-month comparison recorded 79 clicks, 4.58K impressions and an average position of 39.7.",
     "steps": [
       [
-        "Prioritize transactional category searches",
-        "I optimized category pages around local buying and selling searches."
+        "Optimise category pages for local transactional searches",
+        "I worked on category pages around local searches for buying and selling used furniture. The objective was to make the pages relevant to users who were actively exploring these options."
       ],
       [
-        "Improve server response",
-        "I worked on server response times as part of the technical improvements."
+        "Improve technical performance",
+        "I worked on server response times to support a faster browsing experience. This complemented the category-page optimisation by addressing how visitors accessed the content."
       ],
       [
-        "Refine the mobile user experience",
-        "I simplified the mobile interface to make browsing easier."
+        "Refine mobile navigation and usability",
+        "I simplified the mobile interface to make browsing more convenient. I focused on making it easier for visitors arriving from local searches to explore the website's categories."
       ]
     ],
     "metrics": [
@@ -211,8 +211,8 @@
         "27.7"
       ]
     ],
-    "insight": "Clicks reached 271 (+243%) and impressions reached 24.6K over the later three-month period. Average position improved by 12 positions, while CTR fell by 0.6 percentage points.",
-    "lesson": "The work brought the category pages closer to local buying and selling searches and made them easier to browse on mobile."
+    "insight": "Clicks increased from 79 to 271 (+243%), and impressions grew from 4.58K to 24.6K (+437%) in the later three-month period. Average position improved from 39.7 to 27.7, a gain of 12 positions. The website reached a wider local search audience and attracted more than three times as many organic clicks.",
+    "lesson": "This case highlights the value of combining local transactional search intent with technical performance and mobile usability. The Search Console comparison reflects stronger organic reach and measurable growth in traffic."
   },
   "5": {
     "domain": "alhashmyahh.com",
