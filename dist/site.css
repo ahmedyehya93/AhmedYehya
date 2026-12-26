@@ -758,7 +758,7 @@ html[lang="ar"] .hero h1 {
   .site-intro { display: none; }
 }
 
-/* Al Hashmiyah: matching, centred numeric columns in both reading directions. */
+/* Case studies: matching, centred numeric columns in both reading directions. */
 .case-comparison table{table-layout:fixed;width:100%}
 .case-comparison thead th:first-child,.case-comparison tbody th{width:44%;text-align:center}
 .case-comparison thead th:not(:first-child),.case-comparison tbody td{width:28%;text-align:center}
@@ -767,3 +767,5 @@ html[lang="ar"] .hero h1 {
 .case-comparison tbody td{font-family:'Schibsted Grotesk',system-ui,sans-serif;font-variant-numeric:tabular-nums lining-nums;font-size:clamp(15px,1.4vw,17px);font-weight:500;white-space:nowrap}
 .case-comparison tbody td:last-child{font-weight:700}
 .case-comparison tbody th{line-height:1.45;overflow-wrap:break-word}
+
+.case-comparison tbody td.metric-empty{font-family:inherit;white-space:normal;overflow-wrap:break-word;line-height:1.45}
