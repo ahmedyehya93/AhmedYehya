@@ -757,3 +757,13 @@ html[lang="ar"] .hero h1 {
 @media (prefers-reduced-motion: reduce) {
   .site-intro { display: none; }
 }
+
+/* Al Hashmiyah: matching, centred numeric columns in both reading directions. */
+.case-comparison table{table-layout:fixed;width:100%}
+.case-comparison thead th:first-child,.case-comparison tbody th{width:44%;text-align:center}
+.case-comparison thead th:not(:first-child),.case-comparison tbody td{width:28%;text-align:center}
+.case-comparison th,.case-comparison td{vertical-align:middle;padding:clamp(12px,1.4vw,16px) clamp(7px,1.8vw,18px)}
+.case-comparison thead th{line-height:1.45;white-space:normal;overflow-wrap:break-word}
+.case-comparison tbody td{font-family:'Schibsted Grotesk',system-ui,sans-serif;font-variant-numeric:tabular-nums lining-nums;font-size:clamp(15px,1.4vw,17px);font-weight:500;white-space:nowrap}
+.case-comparison tbody td:last-child{font-weight:700}
+.case-comparison tbody th{line-height:1.45;overflow-wrap:break-word}
