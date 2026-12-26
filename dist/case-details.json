@@ -213,5 +213,56 @@
     ],
     "insight": "Clicks reached 271 (+243%) and impressions reached 24.6K over the later three-month period. Average position improved by 12 positions, while CTR fell by 0.6 percentage points.",
     "lesson": "The work brought the category pages closer to local buying and selling searches and made them easier to browse on mobile."
+  },
+  "5": {
+    "domain": "alhashmyahh.com",
+    "intro": "A Saudi construction and manufacturing business. I combined technical and on-page SEO with a content strategy targeting commercial and informational searches, supported by topic clusters, contextual internal links and FAQs.",
+    "challenge": "The website recorded 309 organic clicks and 31.8K impressions over the previous three months, with a 1% CTR and an average position of 5.8. The work focused on reducing overlap between articles and expanding coverage of relevant search intent.",
+    "steps": [
+      [
+        "Improve technical and on-page SEO",
+        "I implemented technical and on-page SEO improvements across the website."
+      ],
+      [
+        "Resolve overlapping content",
+        "I removed articles that competed for overlapping search intent, reducing duplication within the content library."
+      ],
+      [
+        "Develop commercial and informational content",
+        "I produced articles targeting commercial queries related to the business’s services and informational articles answering relevant search questions."
+      ],
+      [
+        "Build topic clusters and strengthen internal links",
+        "I grouped related content into topic clusters and improved contextual internal linking between articles."
+      ],
+      [
+        "Add useful FAQs",
+        "I added relevant frequently asked questions to cover additional user needs and clarify key topics."
+      ]
+    ],
+    "metrics": [
+      [
+        "Organic clicks",
+        "309",
+        "1.03K"
+      ],
+      [
+        "Impressions",
+        "31.8K",
+        "106K"
+      ],
+      [
+        "CTR",
+        "1%",
+        "1%"
+      ],
+      [
+        "Average position",
+        "5.8",
+        "6.3"
+      ]
+    ],
+    "insight": "Organic clicks grew from 309 to 1.03K and impressions from 31.8K to 106K, approximately 233% growth in each metric. CTR remained at 1% as displayed, while average position moved from 5.8 to 6.3, a slight decline. The comparison shows expanded organic visibility and more clicks, not an improvement in average position.",
+    "lesson": "This project combined technical and on-page improvements with a more focused content library, intent-led articles, topic clusters, internal linking and FAQs. The measured outcome was a greater organic search presence and more clicks."
   }
 }
