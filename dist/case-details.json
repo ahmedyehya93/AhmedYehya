@@ -216,28 +216,32 @@
   },
   "5": {
     "domain": "alhashmyahh.com",
-    "intro": "A Saudi construction and manufacturing business. I combined technical and on-page SEO with a content strategy targeting commercial and informational searches, supported by topic clusters, contextual internal links and FAQs.",
-    "challenge": "The website recorded 309 organic clicks and 31.8K impressions over the previous three months, with a 1% CTR and an average position of 5.8. The work focused on reducing overlap between articles and expanding coverage of relevant search intent.",
+    "intro": "Al Hashmiyah is a Saudi construction and manufacturing company offering contracting, building maintenance, and aluminium and glass solutions. I expanded its organic search presence through a combined programme of technical SEO, on-page optimisation, content restructuring and search-intent-led publishing.",
+    "challenge": "The website was already appearing in search, with an average position of 5.8, but recorded just 309 organic clicks from 31.8K impressions during the previous three months. The challenge was to broaden relevant search coverage without adding more pages that competed with each other. I focused on organising the existing content around distinct search intents and building new content that could support customers at different stages of their decision.",
     "steps": [
       [
-        "Improve technical and on-page SEO",
-        "I implemented technical and on-page SEO improvements across the website."
+        "Strengthen the technical and on-page foundations",
+        "I worked on technical SEO to support the website’s discoverability and made on-page improvements to clarify the relevance of its pages. The aim was to make the content easier for search engines to understand before expanding the content library."
       ],
       [
-        "Resolve overlapping content",
-        "I removed articles that competed for overlapping search intent, reducing duplication within the content library."
+        "Remove keyword cannibalisation and content overlap",
+        "I removed articles that targeted overlapping topics and search intents. This helped establish a clearer purpose for the remaining content rather than maintaining multiple articles competing to answer the same search."
       ],
       [
-        "Develop commercial and informational content",
-        "I produced articles targeting commercial queries related to the business’s services and informational articles answering relevant search questions."
+        "Create commercial content aligned with the business’s services",
+        "I developed substantial articles targeting commercial keywords, with a focus on users comparing solutions or evaluating a service provider. The content connected those search needs with the company’s actual offerings in a way that supported potential customers’ decisions."
       ],
       [
-        "Build topic clusters and strengthen internal links",
-        "I grouped related content into topic clusters and improved contextual internal linking between articles."
+        "Expand informational search coverage",
+        "Alongside commercial content, I produced informational articles focused on the questions potential customers ask before choosing a solution. This widened the range of relevant searches the website could address without turning every article into a service pitch."
       ],
       [
-        "Add useful FAQs",
-        "I added relevant frequently asked questions to cover additional user needs and clarify key topics."
+        "Establish topic clusters with stronger internal linking",
+        "I organised related commercial and informational articles into topic clusters and improved contextual linking between them. Instead of treating each article as an isolated page, the structure linked supporting information with the relevant commercial topics, creating clearer paths through the content."
+      ],
+      [
+        "Answer additional search needs through FAQs",
+        "I added relevant FAQs to complement the main content and answer specific questions that readers might have. This helped cover distinct sub-intents in the same article rather than creating another overlapping page for each question."
       ]
     ],
     "metrics": [
@@ -262,7 +266,7 @@
         "6.3"
       ]
     ],
-    "insight": "Organic clicks grew from 309 to 1.03K and impressions from 31.8K to 106K, approximately 233% growth in each metric. CTR remained at 1% as displayed, while average position moved from 5.8 to 6.3, a slight decline. The comparison shows expanded organic visibility and more clicks, not an improvement in average position.",
-    "lesson": "This project combined technical and on-page improvements with a more focused content library, intent-led articles, topic clusters, internal linking and FAQs. The measured outcome was a greater organic search presence and more clicks."
+    "insight": "Organic clicks rose from 309 to 1.03K, approximately 3.3 times the previous period (+233%). Impressions grew from 31.8K to 106K, also approximately 3.3 times (+233%). These figures are rounded as displayed in Search Console. The displayed CTR remained at 1%, so the measured click growth coincided primarily with the expansion in impressions. Average position moved from 5.8 to 6.3, a slight decline; the wider search exposure did not translate into a better site-wide average ranking. The data demonstrates greater organic reach and more traffic, not a quantified improvement in conversions or revenue.",
+    "lesson": "The project demonstrates the value of combining a technically sound foundation with a focused content strategy: remove competing content, cover commercial and informational intent distinctly, and connect related articles through topic clusters, contextual internal links and useful FAQs. Rather than measuring success by the number of new articles alone, I measured the change in real organic visibility and clicks."
   }
 }
