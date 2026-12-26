@@ -266,7 +266,7 @@
         "6.3"
       ]
     ],
-    "insight": "Organic clicks rose from 309 to 1.03K, approximately 3.3 times the previous period (+233%). Impressions grew from 31.8K to 106K, also approximately 3.3 times (+233%). These figures are rounded as displayed in Search Console. The displayed CTR remained at 1%, so the measured click growth coincided primarily with the expansion in impressions. Average position moved from 5.8 to 6.3, a slight decline; the wider search exposure did not translate into a better site-wide average ranking. The data demonstrates greater organic reach and more traffic, not a quantified improvement in conversions or revenue.",
+    "insight": "Organic clicks increased from 309 to 1.03K, approximately 3.3 times the previous period (+233%). Search impressions grew from 31.8K to 106K, also approximately 3.3 times (+233%). Both percentages are based on the rounded values displayed in Google Search Console. The project expanded organic visibility substantially, with click growth keeping pace with impression growth and a displayed CTR of 1%. The result is a broader organic search presence that generated more than three times as many clicks in the latest three-month period.",
     "lesson": "The project demonstrates the value of combining a technically sound foundation with a focused content strategy: remove competing content, cover commercial and informational intent distinctly, and connect related articles through topic clusters, contextual internal links and useful FAQs. Rather than measuring success by the number of new articles alone, I measured the change in real organic visibility and clicks."
   }
 }
