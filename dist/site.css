@@ -769,3 +769,6 @@ html[lang="ar"] .hero h1 {
 .case-comparison tbody th{line-height:1.45;overflow-wrap:break-word}
 
 .case-comparison tbody td.metric-empty{font-family:inherit;white-space:normal;overflow-wrap:break-word;line-height:1.45}
+
+/* Arabic case-study metrics: retain LTR digits, align with RTL labels. */
+html[lang="ar"] :is(.project-result, .result-strip) strong[dir="ltr"] { text-align: right; }
