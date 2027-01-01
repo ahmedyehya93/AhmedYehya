@@ -772,3 +772,10 @@ html[lang="ar"] .hero h1 {
 
 /* Arabic case-study metrics: retain LTR digits, align with RTL labels. */
 html[lang="ar"] :is(.project-result, .result-strip) strong[dir="ltr"] { text-align: right; }
+
+/* Scoped domain migration checklist and single-period metrics. */
+.migration-checklist{list-style:none;padding:0;margin:24px 0;border-top:1px solid var(--line)}
+.migration-checklist li{position:relative;padding:15px 0 15px 38px;padding-inline:38px 0;border-bottom:1px solid var(--line);font-size:18px;line-height:1.7;color:var(--ink-2)}
+.migration-checklist li::before{content:"✓";position:absolute;inset-inline-start:0;top:17px;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--clicks-soft);color:var(--clicks);font-weight:700;font-size:16px}
+.sls-metrics.case-comparison thead th:first-child,.sls-metrics.case-comparison tbody th{width:66%}
+.sls-metrics.case-comparison thead th:not(:first-child),.sls-metrics.case-comparison tbody td{width:34%}

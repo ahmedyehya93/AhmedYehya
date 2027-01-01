@@ -319,5 +319,44 @@
     ],
     "insight": "Organic clicks increased by approximately 193%, and impressions grew by around 104%. Average search position improved by 7.2 places, while CTR rose to 0.3%. The significance of these results is that greater search visibility was accompanied by more organic clicks and improved average rankings.",
     "lesson": "The Rekaz Soft project demonstrates how realigning an SEO strategy can support organic search growth. The work connected keyword targeting with commercial objectives, improved content and technical foundations, and integrated off-page SEO into the same overall strategy."
+  },
+  "7": {
+    "domain": "slsworldwideus.com",
+    "intro": "Domain Migration and Organic Search Continuity",
+    "challenge": "The project involved migrating the website to a new domain while minimizing the risk of losing organic visibility and preserving the value of existing pages and backlinks.\n\nI approached the migration as a technical SEO project rather than a simple change of website address, with the objective of transferring existing search signals to the new domain.",
+    "steps": [
+      [
+        "01 | Pre-migration checklist",
+        "✓ Inventory existing pages and articles, identifying key URLs by organic clicks and impressions.\n\n✓ Build a URL mapping plan connecting each old URL to its corresponding destination on the new domain.\n\n✓ Preserve relevant content, page titles, meta descriptions, heading structures and existing SEO signals.\n\n✓ Identify pages with external backlinks to ensure that incoming links lead to relevant destinations."
+      ],
+      [
+        "02 | Migration implementation checklist",
+        "✓ Implement permanent 301 redirects from old URLs to their corresponding new URLs rather than redirecting every page to the homepage.\n\n✓ Update internal links to point directly to the new domain.\n\n✓ Review canonical tags to ensure they reference the correct preferred URLs.\n\n✓ Update the XML sitemap and robots.txt configuration for the new domain.\n\n✓ Connect the new domain to Google Search Console and submit a Change of Address request to notify Google of the migration."
+      ],
+      [
+        "03 | Post-migration technical SEO checklist",
+        "✓ Check HTTP responses and redirects, looking for unnecessary redirect chains and loops.\n\n✓ Review 404, soft 404 and 5xx errors, as well as broken internal links.\n\n✓ Assess crawlability and indexability, including noindex directives and robots.txt restrictions.\n\n✓ Verify alignment between canonical tags and the XML sitemap, ensuring that intended indexable URLs use the new domain.\n\n✓ Review image, CSS and JavaScript loading, structured data and on-page SEO elements after migration.\n\n✓ Assess mobile performance and Core Web Vitals: LCP, INP and CLS.\n\n✓ Monitor indexing reports and URL Inspection in Google Search Console to identify issues affecting page discovery and search visibility."
+      ]
+    ],
+    "metrics": [
+      [
+        "Organic clicks",
+        "114"
+      ],
+      [
+        "Impressions",
+        "22.1K"
+      ],
+      [
+        "Average CTR",
+        "0.5%"
+      ],
+      [
+        "Average position",
+        "20.5"
+      ]
+    ],
+    "insight": "The three-month Google Search Console report following the start of the migration recorded:\n\n- **114** organic search clicks.\n- **22.1K** impressions.\n- **0.5%** average CTR.\n- **20.5** average search position.\n\nThe performance snapshot shows an overall upward trend in impressions during the reporting period, alongside organic clicks recorded on the new domain.",
+    "lesson": "I managed the domain migration as an end-to-end technical SEO project, from URL mapping and redirects to crawlability, indexability and post-migration performance monitoring. The objective was to maintain search visibility and reduce the technical risks associated with changing domains."
   }
 }

@@ -1,5 +1,6 @@
 const arabic = document.documentElement.lang === "ar";
 const cases=[
+{id:7,name:'SLS Worldwide',category:'Technical SEO',title:"Managing a domain migration, permanent redirects, technical SEO checks and organic search visibility.",clicks:'114',impressions:'22.1K'},
 {id:6,name:'Rekaz Soft',category:'Software',title:'Realigning SEO with commercial search intent and achieving 193% organic click growth.',clicks:'698',impressions:'206K'},
 {id:5,name:'Al Hashmiyah',category:'Construction',title:'Expanding organic visibility with intent-led content.',clicks:'1.03K',impressions:'106K'},
 {id:4,name:'Bedaya Health',category:'Healthcare',title:'Turning visibility into stronger organic reach.',clicks:'109K',impressions:'5.06M'},
@@ -9,6 +10,7 @@ const cases=[
 {id:0,name:'Souq Used Furniture',category:'Local SEO',title:'Reaching local customers with buying intent.',clicks:'271',impressions:'24.6K'}
 ];
 const arabicCards = {
+  "7": ["التحسين التقني / نقل الدومين", "نقل الدومين وإدارة التحويلات والفحص التقني ومتابعة الظهور العضوي."],
   "6": ["البرمجة والتحول الرقمي","إعادة تصحيح مسار السيو نحو البحث التجاري وزيادة النقرات العضوية بنسبة 193%."],
   "5": ["المقاولات والصناعة","توسيع الظهور العضوي ببناء محتوى يستهدف نوايا البحث."],
   "4": [
@@ -32,7 +34,7 @@ const arabicCards = {
     "الوصول إلى عملاء محليين يبحثون عن أثاث مستعمل."
   ]
 };
-const casePaths={"6": "case-rekaz-soft.html", "5": "case-alhashmyahh.html", "4": "case-bedaya-health.html", "2": "case-botsmsg.html", "3": "case-dr-kareem-shilwa.html", "1": "case-right-nutritions.html", "0": "case-souq-used-furniture.html"};
+const casePaths={"7": "case-sls-worldwide.html", "6": "case-rekaz-soft.html", "5": "case-alhashmyahh.html", "4": "case-bedaya-health.html", "2": "case-botsmsg.html", "3": "case-dr-kareem-shilwa.html", "1": "case-right-nutritions.html", "0": "case-souq-used-furniture.html"};
 const projects=document.querySelector('#projects'),dialog=document.querySelector('dialog');
 function render(filter='All'){projects.innerHTML=cases.filter(c=>filter==='All'||c.category===filter).map(c=>{
 const name = arabic && c.id === 6 ? 'ريكاز سوفت' : arabic && [5,6].includes(c.id) ? 'الهاشمية' : c.name;
