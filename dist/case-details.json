@@ -264,5 +264,60 @@
     ],
     "insight": "Organic clicks increased from 309 to 1.03K, approximately 3.3 times the previous period (+233%). Search impressions grew from 31.8K to 106K, also approximately 3.3 times (+233%). Both percentages are based on the rounded values displayed in Google Search Console. The project expanded organic visibility substantially, with click growth keeping pace with impression growth and a displayed CTR of 1%. The result is a broader organic search presence that generated more than three times as many clicks in the latest three-month period.",
     "lesson": "The project demonstrates the value of combining a technically sound foundation with a focused content strategy: remove competing content, cover commercial and informational intent distinctly, and connect related articles through topic clusters, contextual internal links and useful FAQs. Rather than measuring success by the number of new articles alone, I measured the change in real organic visibility and clicks."
+  },
+  "6": {
+    "domain": "rekazsoft.sa",
+    "intro": "Rekaz Soft is a Saudi software development company specializing in digital solutions, website and e-commerce development, mobile applications, and ERP systems. I worked on rebuilding the website’s SEO strategy around the company’s commercial objectives, combining service-page optimization, content development, technical improvements, and off-page SEO. Organic clicks increased from 238 to 698, while impressions approximately doubled and average search position improved.",
+    "challenge": "When I took over the website, its challenges extended beyond technical SEO. The direction of its search strategy also needed reconsideration. Service pages lacked the depth and commercial relevance needed to reach customers looking for the company’s software solutions. Meanwhile, keyword targeting focused on informational searches, leaving commercially relevant search opportunities underutilized. Existing content also needed improvement in usefulness and alignment with search intent. XML sitemap issues and user experience problems, particularly CLS and INP, presented additional technical challenges.",
+    "steps": [
+      [
+        "Realigning keyword targeting",
+        "I redefined keyword priorities around Rekaz Soft’s services and how prospective customers search for them in Saudi Arabia. I prioritized commercial queries related to software development companies, web and e-commerce development, and business systems, while using informational content to support the customer’s decision-making journey."
+      ],
+      [
+        "Strengthening service pages",
+        "I improved service-page content to communicate the scope of Rekaz Soft’s solutions and address the needs of prospective customers evaluating service providers. The work also included refining meta descriptions and adding relevant structured data to clarify the purpose of these pages for search engines."
+      ],
+      [
+        "Rebuilding content and supporting commercial pages",
+        "I reviewed existing articles and refined their titles, structure, and content around search intent. I expanded the strategy to include new commercially focused topics connected to the company’s services and strengthened contextual internal linking between supporting content and relevant commercial pages."
+      ],
+      [
+        "Addressing crawlability and XML sitemap issues",
+        "I worked on sitemap-related issues and reviewed crawlability and indexing to support the discovery of important pages and provide search engines with clearer access to relevant website content."
+      ],
+      [
+        "Improving performance and user experience",
+        "I focused on addressing layout instability during page loading (Cumulative Layout Shift, or CLS) and delayed responses to user interactions (Interaction to Next Paint, or INP). The optimization work included reviewing performance-related resources such as image sizes, JavaScript, CSS, and font-loading behavior to support a faster and more stable browsing experience."
+      ],
+      [
+        "Building relevant backlinks alongside on-site improvements",
+        "In parallel with content and technical optimization, I worked on developing the website’s backlink profile. I focused on identifying relevant opportunities, evaluating the suitability of publishing websites against Rekaz Soft’s industry and the target topic, and directing links to appropriate pages and content to support organic search visibility."
+      ]
+    ],
+    "metrics": [
+      [
+        "Organic clicks",
+        "238",
+        "698"
+      ],
+      [
+        "Impressions",
+        "101K",
+        "206K"
+      ],
+      [
+        "CTR",
+        "0.2%",
+        "0.3%"
+      ],
+      [
+        "Average position",
+        "23.3",
+        "16.1"
+      ]
+    ],
+    "insight": "Organic clicks increased by approximately 193%, and impressions grew by around 104%. Average search position improved by 7.2 places, while CTR rose to 0.3%. The significance of these results is that greater search visibility was accompanied by more organic clicks and improved average rankings.",
+    "lesson": "The Rekaz Soft project demonstrates how realigning an SEO strategy can support organic search growth. The work connected keyword targeting with commercial objectives, improved content and technical foundations, and integrated off-page SEO into the same overall strategy."
   }
 }
