@@ -43,27 +43,41 @@
  new IntersectionObserver(es=>{visible=es[0].isIntersecting;start()},{threshold:.25}).observe(carousel);
  new ResizeObserver(configure).observe(track);document.addEventListener('visibilitychange',start);reduced.addEventListener('change',()=>{if(reduced.matches)playing=false;start()});configure();start();
 })();
-/* Production candidate form: native approved POST, validation only, no simulated success. */
+/* Production contact form: async submission, explicit provider success only, no automatic retry. */
 (() => {
  const form=document.querySelector('[data-review-production-form]');if(!form)return;
- const ar=document.documentElement.lang==='ar',fields=[...form.querySelectorAll('input:not([type=hidden]):not([name=_honey]),textarea')],submit=form.querySelector('button[type=submit]'),status=form.querySelector('.review-form-status'),original=submit.innerHTML;
- function validate(e){const error=document.getElementById(e.id+'-review-error');let message='';
-  if(e.validity.valueMissing)message=ar?'يرجى إكمال هذا الحقل.':'Please complete this field.';
-  else if(e.validity.typeMismatch)message=e.type==='email'?(ar?'يرجى إدخال بريد إلكتروني صحيح.':'Enter a valid email address.'):(ar?'يرجى إدخال رابط صحيح.':'Enter a valid website URL.');
-  else if(e.validity.tooShort||(e.minLength>0&&e.value.length>0&&e.value.length<e.minLength))message=ar?'يرجى كتابة 20 حرفًا على الأقل.':'Enter at least 20 characters.';
-  else if(!e.validity.valid)message=ar?'يرجى مراجعة هذا الحقل.':'Please check this field.';
+ const ar=document.documentElement.lang==='ar',fields=[...form.querySelectorAll('input:not([type=hidden]):not([name=_gotcha]),textarea')],submit=form.querySelector('button[type=submit]'),status=form.querySelector('.review-form-status'),original=submit.innerHTML;
+ const text=(a,b)=>ar?a:b;
+ function validate(e){
+  const error=document.getElementById(e.id+'-review-error');let message='';
+  // Optional site field is arbitrary text; do not impose a format or require it.
+  if(e.required&&!e.value.trim())message=text('يرجى إكمال هذا الحقل.','Please complete this field.');
+  else if(e.type==='email'&&e.validity.typeMismatch)message=text('يرجى إدخال بريد إلكتروني صحيح.','Enter a valid email address.');
+  else if(e.required&&!e.validity.valid)message=text('يرجى مراجعة هذا الحقل.','Please check this field.');
   e.setAttribute('aria-invalid',String(!!message));error.hidden=!message;error.textContent=message;return !message;
  }
  fields.forEach(e=>{const error=document.createElement('span');error.id=e.id+'-review-error';error.className='review-field-error';error.hidden=true;error.setAttribute('aria-live','polite');e.after(error);e.setAttribute('aria-describedby',error.id);e.addEventListener('blur',()=>validate(e));e.addEventListener('input',()=>{if(e.getAttribute('aria-invalid')==='true')validate(e);status.hidden=true})});
- form.addEventListener('submit',e=>{
-  if(form.getAttribute('aria-busy')==='true'){e.preventDefault();return}
-  const invalid=fields.filter(x=>!validate(x));
-  if(invalid.length){e.preventDefault();invalid[0].focus();return;}
-  form.setAttribute('aria-busy','true');submit.disabled=true;submit.textContent=ar?'جاري الإرسال…':'Sending…';status.hidden=true;
-  // The native approved POST and existing external confirmation page determine real success.
+ form.noValidate=true;
+ form.addEventListener('submit',async e=>{
+  e.preventDefault();if(form.getAttribute('aria-busy')==='true')return;
+  const invalid=fields.filter(x=>!validate(x));if(invalid.length){invalid[0].focus();return;}
+  form.setAttribute('aria-busy','true');submit.disabled=true;submit.textContent=text('جاري الإرسال…','Sending…');status.hidden=true;
+  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),20000);
+  try{
+   const body=new FormData(form);const returnPage=body.get('return_page');body.delete('return_page');
+   const response=await fetch(form.action,{method:'POST',body,headers:{Accept:'application/json'},signal:controller.signal});
+   const data=await response.json().catch(()=>null);
+   if(!response.ok||!data||data.ok!==true)throw new Error('Submission not confirmed');
+   const next=new URL(returnPage,location.href);
+   // Redirect only after success, and only to the same portfolio origin.
+   if(next.origin===location.origin)location.assign(next.href);
+   else location.assign(new URL(ar?'thanks.html':'thanks.html',location.href).href);
+  }catch(err){
+   status.textContent=text('تعذر تأكيد إرسال رسالتك. بياناتك ما زالت موجودة؛ يمكنك إعادة المحاولة أو التواصل مباشرة عبر البريد أو واتساب.','We could not confirm your message was sent. Your details are still here; you can retry or contact me directly by email or WhatsApp.');
+   status.hidden=false;
+  }finally{clearTimeout(timer);form.removeAttribute('aria-busy');submit.disabled=false;submit.innerHTML=original;}
  });
  addEventListener('pageshow',()=>{form.removeAttribute('aria-busy');submit.disabled=false;submit.innerHTML=original;});
-
 })();
 
 /* One open FAQ answer per panel, including browsers without native details grouping. */
